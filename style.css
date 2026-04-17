@@ -1,0 +1,90 @@
+header { 
+background-color: rgb(247, 33, 200);
+text-align: left;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+judul {
+    display: flex;
+    align-items: center;
+    gap: 1Opx;
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    background-color: rgb(0, 5, 10);
+    color: rgb(0, 6, 19);
+    text-decoration: none;
+}
+.navigasi a{
+    color: rgb(13, 14, 14);
+    font-size: 24px;
+    gap: 15 px;
+    text-decoration: none;
+    margin-right: 30px; 
+    
+    body { 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .sambutan {
+        font-size: 15px;
+    }
+    .judul img {
+height: 40px;
+border-radius: 900px;
+    }
+    .sap-container {
+        width: 100px;
+        overflow: hidden;
+        margin: 20px;
+}
+iframe {
+    width: 100px;
+    border: 2px solid rgb(255, 250, 250)
+}
+footer {
+    text-align: center;
+    color: aliceblue;
+    background-color: beige;
+    padding: 30px;
+}
+footer a{
+    color: rgb(216, 232, 247);
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin-right: 30px;
+}
+a:hover {
+    scroll-behavior: smooth;
+}
+.keren img {
+    text-align: center;
+    border: 12px;
+    border-radius: 15px;
+    text-decoration: 30px;
+}
+.keren a {
+    color: rgb(14, 8, 8);
+    font-size: 17px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 15px;
+    text-decoration: none;
+    margin: 30px;
+
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.keren img{
+    text-align: center;
+    border: 12px;
+    text-decoration: none;
+}
+
+.keren a{
+    color:rgb(7, 12, 12);
+    font-size: 17px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin-right: 30px;
+}
